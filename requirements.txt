@@ -1,0 +1,7 @@
+gradio
+datasets
+pandas
+pypdf
+python-docx
+scikit-learn
+numpy
